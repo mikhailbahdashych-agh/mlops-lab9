@@ -2,7 +2,7 @@ Exercise 1
 
 Question: why is it better to push every release under a new tag (v1, v2) than to overwrite one tag such as latest? Think about which code the next deployment would run, for example one that only changes an environment variable, and how you would go back to the previous version.
 
-> The things is that with a new tag for every release, we always know exactly which code a deployme[text](.)nt runs. If we overwrite latest tag, even a deployment that only changes an environment variable or something like that can could pull new code we didn't mean to deploy. Screenshot of the repo is in [here](./1_ecr.png).
+> The things is that with a new tag for every release, we always know exactly which code a deployment runs. If we overwrite latest tag, even a deployment that only changes an environment variable or something like that can could pull new code we didn't mean to deploy. Screenshot of the repo is in [here](./1_ecr.png).
 
 Exercise 2
 
